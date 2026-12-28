@@ -8,7 +8,7 @@ let records = []; // kept in memory: resets when the server restarts
 let nextId = 1;
 
 app.get('/health', (req, res) =>
-  res.json({ status: 'healthy', version: process.env.GIT_SHA || 'local' }));
+  res.json({ status: 'ok', version: process.env.GIT_SHA || 'local' }));
 
 app.get('/api/utang', (req, res) => res.json(records));
 
